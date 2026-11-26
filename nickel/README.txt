@@ -1,1 +1,0 @@
-Open index.html in a browser or use VS Code Live Server. All data are illustrative. No backend is required.
